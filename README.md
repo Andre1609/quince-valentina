@@ -78,3 +78,5 @@ Crea un `.env` con tus propias credenciales de Supabase y EmailJS. Para ver el c
 ## 📝 Aprendizajes
 
 Seguridad con RLS, diseño de funciones en Postgres, tareas programadas, integración de servicios de correo y despliegue continuo.
+
+> ⚠️ La base de datos corre en el plan gratuito de Supabase, que pausa los proyectos tras 7 días sin actividad. Si el formulario no responde, es por eso; las capturas muestran el flujo completo.
